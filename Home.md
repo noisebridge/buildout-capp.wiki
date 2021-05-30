@@ -1,10 +1,12 @@
 Welcome to the buildout-capp wiki!
 
+# Details
 Saturday buildouts noon-5
-Tuesday meetings 7
 
-Main areas for buildout
-These will be used as tags on buildout issues
+Tuesday meetings 7pm
+
+# Areas
+Main areas of the space. These will be used as tags on buildout issues.
 
 ## Front Porch
 Should be treated as semi-public space. 
