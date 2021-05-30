@@ -15,6 +15,7 @@ Short term may contain giant laser cutters b/c of easy ventilation
 Medium term, the laser cutters will move to the back and 
 ## Entryway (between the front door and stairs)
 ## Turing (the glassed in front office looking space)
+## Hackitorium
 ## Lockers
 ## Sewing 
 ## Soldering
