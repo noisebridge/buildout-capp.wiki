@@ -21,7 +21,10 @@ Medium term, the laser cutters will move to the back and
 ## Shop (wood/metal)
 ## Back stairs
 ## Bathroom (accessible)
-## Extra room (I forget what this is called but isn't there a tiny room by the back stairs)
+## Other bathroom
+Is there a 2nd bathroom downstairs?
+## Extra room 
+I forget what this is called but isn't there a tiny room by the back stairs?
 ## Murder hole
 The windowless room i dimly remember from nightmares
 ## Back porch 
